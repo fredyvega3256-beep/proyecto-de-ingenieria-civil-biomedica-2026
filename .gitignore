@@ -1,0 +1,52 @@
+# =============================================================================
+# .gitignore — Sistema Clínico de Urgencias & Servidor Terminológico SNOMED CT
+# =============================================================================
+
+# Secretos y credenciales locales (NUNCA versionar)
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+*.crt
+
+# Entornos virtuales y caché de Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Base de datos SQLite operativa y archivos WAL/SHM (se auto-inicializan al arrancar)
+retroalimentacion.db
+retroalimentacion.db-shm
+retroalimentacion.db-wal
+*.db
+*.sqlite
+*.sqlite3
+
+# Copias de seguridad en caliente generadas en operación
+backups/*.db
+backups/*.sqlite*
+
+# Binarios descargados automáticamente y estado de túnel HTTPS en ejecución
+tools/cloudflared.exe
+tools/cloudflared
+tools/.cloudflared_tunel.log
+tools/.tunel_activo.json
+
+# Repositorio externo upstream IHTSDO/snowstorm (usar deploy/docker-compose.snowstorm.yml)
+snowstorm/
+
+# Paquetes RF2 SNOMED CT descargados (archivos > 300 MB sujetos a licencia MLDS)
+*.zip
+
+# Scripts temporales de depuración y configuraciones locales de asistente/IDE
+scratch/
+.agent/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

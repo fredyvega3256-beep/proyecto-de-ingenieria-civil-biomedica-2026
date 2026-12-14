@@ -1,0 +1,10 @@
+{
+  "modelo_ia": "gemini-flash-lite-latest",
+  "motor_ia": "local",
+  "servidor_snomed": "local",
+  "servidor_url_custom": "",
+  "edicion_snomed": "espanol",
+  "browser_snomed": "ihtsdo_es",
+  "idioma_interfaz": "es",
+  "idioma_snomed": "es"
+}
