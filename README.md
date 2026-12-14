@@ -26,7 +26,7 @@
 7. [Resultados Cuantitativos Verificados](#7-resultados-cuantitativos-verificados)
 8. [Estructura del Repositorio](#8-estructura-del-repositorio)
 9. [Continuidad Futura y Proyección a Producción](#9-continuidad-futura-y-proyección-a-producción)
-10. [Anexos e Informe Técnico](#10-anexos-e-informe-técnico)
+10. [Anexos Técnicos](#10-anexos-técnicos)
 
 ---
 
@@ -271,8 +271,6 @@ servidor-terminologico/
     ├── ANEXO_A_API_Y_DATOS.md         # Anexo A: 59 endpoints REST, 13 tablas SQLite, RBAC y Pydantic
     ├── ANEXO_B_INSTALACION_REPRODUCIBLE.md # Anexo B: Despliegue reproducible, troubleshooting y continuidad
     ├── ANEXO_C_BITACORA_Y_RESULTADOS.md    # Anexo C: Contraste Gantt vs Bitácora real y tablas cuantitativas
-    ├── INFORME_TESIS_MEJORADO.pdf     # Informe Técnico-Académico actualizado (≤ 8 págs. sin portada ni anexos)
-    ├── INFORME_TESIS_MEJORADO.html    # Fuente maquetada del informe para edición y reimpresión
     └── images/                        # Carta Gantt original y 4 figuras técnicas de alta resolución (300 DPI)
 ```
 
@@ -288,9 +286,8 @@ Para transferir esta plataforma hacia producción hospitalaria bajo la normativa
 
 ---
 
-## 10. Anexos e Informe Técnico
+## 10. Anexos Técnicos
 
-- **Informe Técnico-Académico Mejorado (≤ 8 páginas cuerpo principal):** [`docs/INFORME_TESIS_MEJORADO.pdf`](docs/INFORME_TESIS_MEJORADO.pdf) *(fuente editable en [`docs/INFORME_TESIS_MEJORADO.html`](docs/INFORME_TESIS_MEJORADO.html))*
 - **Anexo A — Arquitectura de Datos, RBAC, Pydantic y 59 Endpoints REST:** [`docs/ANEXO_A_API_Y_DATOS.md`](docs/ANEXO_A_API_Y_DATOS.md)
 - **Anexo B — Manual de Despliegue Reproducible, Operación y Continuidad:** [`docs/ANEXO_B_INSTALACION_REPRODUCIBLE.md`](docs/ANEXO_B_INSTALACION_REPRODUCIBLE.md)
 - **Anexo C — Bitácora Cronológica (Contraste Gantt) y Resultados Cuantitativos:** [`docs/ANEXO_C_BITACORA_Y_RESULTADOS.md`](docs/ANEXO_C_BITACORA_Y_RESULTADOS.md)
